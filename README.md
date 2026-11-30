@@ -1,5 +1,8 @@
 # unicows
 
+[![built with clang-retro](https://clang-retro.github.io/assets/brand/badges/built-with.svg)](https://clang-retro.github.io/)
+[![target: Win32](https://clang-retro.github.io/assets/brand/badges/win32.svg)](https://github.com/clang-retro/unicows)
+
 This is a free replacement for the Microsoft Layer for Unicode
 (`unicows.dll`). It lets Unicode programs (ones that call the W functions of
 the Windows API) run on Windows 95, 98 and ME, which implement almost none of
