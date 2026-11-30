@@ -2,7 +2,7 @@
 # Build unicows.dll, and the same DLL as opencow.dll (the name libunicows
 # falls back to), for Windows 95, 98 and ME.
 #
-#   BIN      directory with clang and llvm-dlltool (a clang-dos toolchain)
+#   BIN      directory with clang and llvm-dlltool (a clang-retro toolchain)
 #   SYSROOT  its win9x-msvcrt sysroot, for the headers and import libraries
 #   OUT      build directory (default: ./build)
 #   CPU      -march (default: i386)
