@@ -4,7 +4,7 @@
  * the system does not know a version, the next older one is tried.
  *
  * Copyright (C) clang-retro contributors.
- * SPDX-License-Identifier: AGPL-3.0-only
+ * SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
  */
 #include "ow.h"
 #include <ras.h>

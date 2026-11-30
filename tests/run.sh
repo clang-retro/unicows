@@ -4,7 +4,7 @@
 #   BIN, SYSROOT, OUT  as for build.sh
 #
 # Copyright (C) clang-retro contributors.
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
 set -e
 : "${BIN:?set BIN}" "${SYSROOT:?set SYSROOT}"
 here=$(cd "$(dirname "$0")" && pwd)
