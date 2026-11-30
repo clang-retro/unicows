@@ -5,7 +5,7 @@
  * calls the A function that Windows 9x has, and converts the results back.
  *
  * Copyright (C) clang-retro contributors.
- * SPDX-License-Identifier: AGPL-3.0-only
+ * SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
  */
 #ifndef OPENCOW_OW_H
 #define OPENCOW_OW_H

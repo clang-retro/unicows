@@ -5,7 +5,7 @@
  * fields, and converted by the same code.
  *
  * Copyright (C) clang-retro contributors.
- * SPDX-License-Identifier: AGPL-3.0-only
+ * SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
  */
 #include "ow.h"
 #include <winspool.h>

@@ -23,6 +23,6 @@ Refer to [docs/index.md](docs/index.md).
 
 ## License
 
-unicows is under the GNU Affero General Public License, version 3 only.
-If you ship the DLL, you must offer its source. Refer to
+unicows is under the Apache License v2.0 with LLVM Exceptions, the
+license of the LLVM Project. Refer to
 [LICENSE](LICENSE) and [docs/license.md](docs/license.md).

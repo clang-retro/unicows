@@ -1,5 +1,5 @@
 # Copyright (C) clang-retro contributors.
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
 
 # Build unicows.dll with the nightly clang-retro toolchain, check that it
 # imports only what Windows 95 has, and run the tests in Wine.
