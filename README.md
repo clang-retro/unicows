@@ -34,11 +34,11 @@ its source has to be offered with it.
 
 ## Building
 
-It is built with the [clang-dos](https://github.com/clang-retro/dos-sdk)
+It is built with the [clang-retro](https://github.com/clang-retro/dos-sdk)
 toolchain and its `win9x-msvcrt` sysroot:
 
 ```sh
-BIN=~/clang-dos/bin SYSROOT=~/clang-dos/sysroots/win9x-msvcrt sh build.sh
+BIN=~/clang-retro/bin SYSROOT=~/clang-retro/sysroots/win9x-msvcrt sh build.sh
 ```
 
 `build/unicows.dll` is the DLL. `build/opencow.dll` is the same file, under
