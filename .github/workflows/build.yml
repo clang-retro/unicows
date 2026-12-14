@@ -18,10 +18,10 @@ jobs:
   build:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: clang-retro/win32-sdk
           path: win32-sdk
@@ -48,7 +48,7 @@ jobs:
         run: python3 win32-sdk/tools/check-imports.py build/unicows.dll
       - name: Test
         run: OUT=$PWD/build sh tests/run.sh
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: unicows
           path: |
