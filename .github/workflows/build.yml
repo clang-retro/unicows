@@ -28,10 +28,8 @@ jobs:
           persist-credentials: false
       - name: Toolchain
         run: |
-          # Nightlies made before the project was renamed have the old name.
-          url=https://github.com/clang-retro/dos-sdk/releases/download/nightly
-          curl -fsSL -o tc.tar.xz "$url/clang-retro-linux-x86_64.tar.xz" ||
-            curl -fsSL -o tc.tar.xz "$url/clang-dos-linux-x86_64.tar.xz"
+          url=https://github.com/clang-retro/toolchain/releases/download/nightly
+          curl -fsSL -o tc.tar.xz "$url/clang-retro-linux-x86_64.tar.xz"
           mkdir -p "$RUNNER_TEMP/tc"
           tar -xJf tc.tar.xz -C "$RUNNER_TEMP/tc"
           dir=$(dirname "$(find "$RUNNER_TEMP/tc" -path '*/bin/clang' | head -n1)")
