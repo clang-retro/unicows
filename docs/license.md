@@ -16,4 +16,4 @@ not be relicensed without its authors, and it covered about 160 functions, so
 none of it is used here. The source keeps the name opencow in places.
 
 Each contributor keeps the copyright in their own work and contributes
-it under the same license; see [CONTRIBUTING.md](../CONTRIBUTING.md).
+it under the same license; refer to [CONTRIBUTING.md](../CONTRIBUTING.md).

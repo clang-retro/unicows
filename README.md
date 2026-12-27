@@ -5,24 +5,22 @@
 
 unicows is a free replacement for the Microsoft Layer for Unicode
 (`unicows.dll`). It lets Unicode programs operate on Windows 95, 98 and
-ME. Each W function changes its strings to the ANSI code page, calls the
-A function of Windows 9x, and changes the results back. The DLL exports
-all 506 functions of the DLL from Microsoft.
+ME. It exports all 506 functions of the DLL from Microsoft.
 
-## Quick start
+## Get started
 
-```sh
-BIN=~/clang-retro/bin SYSROOT=~/clang-retro/sysroots/win9x-msvcrt sh build.sh
-```
-
-Link your program with libunicows and ship `build/unicows.dll` with it.
+- [Build the DLL](docs/building.md)
+- [Use it in your program](docs/using.md)
 
 ## Documentation
 
-Refer to [docs/index.md](docs/index.md).
+- [All documentation](docs/index.md)
+- [Design](docs/design.md)
+- [Limits](docs/limits.md)
+- [Testing](docs/testing.md)
 
 ## License
 
 unicows is under the Apache License v2.0 with LLVM Exceptions, the
-license of the LLVM Project. Refer to
-[LICENSE](LICENSE) and [docs/license.md](docs/license.md).
+license of the LLVM Project. Refer to [LICENSE](LICENSE) and
+[docs/license.md](docs/license.md).
